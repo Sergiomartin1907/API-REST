@@ -1,0 +1,279 @@
+/* ** Custom Properties ** */
+:root {
+  --first-color: rgb(255, 87, 34); /* Naranja deportivo */
+  --second-color: rgb(18, 18, 18); /* Negro profundo */
+  --accent-color: rgb(0, 150, 255); /* Azul eléctrico */
+  --link-color: rgb(0, 180, 216);
+  --success-color: rgb(76, 175, 80);
+}
+
+/* ** Reset Styles ** */
+html {
+  height: 100%;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+
+a {
+  color: var(--link-color);
+  transition: all 0.3s ease-out;
+}
+
+a:hover {
+  color: var(--first-color);
+}
+
+/* ** Bootstrap Styles ** */
+.bg-dark {
+  background-color: var(--second-color) !important;
+}
+
+.dropdown-item {
+  color: var(--first-color);
+  font-weight: bold;
+  transition: all 0.3s ease-out;
+}
+
+.dropdown-item:hover {
+  opacity: 0.75;
+  background-color: rgba(255, 87, 34, 0.1);
+}
+
+.navbar-brand img {
+  width: auto;
+  height: 8rem;
+}
+
+.navbar-dark .navbar-toggler {
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  transition: all 0.3s ease-out;
+}
+
+.navbar-dark .navbar-toggler:hover {
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 87, 34, 0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  opacity: 0.75;
+}
+
+.nav-item {
+  transition: all 0.3s ease-out;
+}
+
+.nav-item:hover {
+  background-color: rgba(255, 87, 34, 0.1);
+}
+
+.nav-link {
+  margin-left: 0.5rem;
+  color: var(--first-color);
+  font-size: 1.15rem;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  color: var(--bs-white);
+}
+
+/* ** My Styles ** */
+main {
+  flex: 1;
+  min-height: 100vh;
+}
+
+.bg-gradient-blue-green {
+  background-color: rgba(0, 150, 255, 1);
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 87, 34, 0.85),
+    rgba(18, 18, 18, 0.95) 79%
+  );
+  background-image: linear-gradient(
+    131deg,
+    rgba(0, 150, 255, 0.88),
+    rgba(255, 87, 34, 0.92)
+  );
+}
+
+/* Estilos específicos para la tienda de zapatillas */
+.table-striped tbody tr:hover {
+  background-color: rgba(255, 87, 34, 0.08);
+  transition: background-color 0.3s ease;
+}
+
+.card {
+  border: none;
+  overflow: hidden;
+}
+
+.card-header {
+  background: linear-gradient(90deg, var(--second-color), rgba(255, 87, 34, 0.8)) !important;
+  border-bottom: 3px solid var(--first-color);
+}
+
+.card-footer {
+  background-color: rgba(18, 18, 18, 0.05);
+  border-top: 2px solid rgba(255, 87, 34, 0.2);
+}
+
+.badge {
+  background-color: var(--accent-color) !important;
+  font-weight: 600;
+  padding: 0.5em 0.8em;
+}
+
+.text-success {
+  color: var(--success-color) !important;
+}
+
+/* Animación para iconos de zapatillas */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.bi-shop {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* // Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  .nav-item:hover {
+    background-color: transparent;
+  }
+}
+
+/* ===== Maintenance Page Styles ===== */
+.maintenance-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 3.5rem 1rem;
+}
+
+.maintenance-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+  backdrop-filter: blur(6px);
+  border-radius: 14px;
+  padding: 2.25rem;
+  max-width: 820px;
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.45);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.maintenance-icon {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(255, 87, 34, 0.3), rgba(0, 150, 255, 0.3));
+  box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+}
+
+.maintenance-icon svg { 
+  width: 64px; 
+  height: 64px; 
+  stroke: #fff; 
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); } 
+  50% { transform: translateY(-8px); }
+}
+
+.maintenance-icon svg { 
+  animation: float 3s ease-in-out infinite; 
+}
+
+.maintenance-title { 
+  font-size: 2.1rem; 
+  font-weight: 800; 
+  margin-bottom: 0.4rem; 
+  letter-spacing: 0.4px; 
+}
+
+.maintenance-desc { 
+  color: rgba(255,255,255,0.9); 
+  font-size: 1.05rem; 
+  margin-bottom: 1rem; 
+}
+
+.maintenance-cta { 
+  display: inline-block; 
+  padding: 0.65rem 1.05rem; 
+  border-radius: 999px; 
+  background: linear-gradient(90deg, var(--first-color), var(--accent-color)); 
+  color: #fff; 
+  font-weight: 700; 
+  text-decoration: none; 
+  box-shadow: 0 8px 26px rgba(255, 87, 34, 0.3); 
+  transition: transform .15s ease, box-shadow .15s ease; 
+}
+
+.maintenance-cta:hover { 
+  transform: translateY(-3px); 
+  box-shadow: 0 12px 34px rgba(255, 87, 34, 0.4); 
+}
+
+.social-icons { 
+  display: flex; 
+  justify-content: center; 
+  gap: 0.6rem; 
+  margin-top: 0.6rem; 
+}
+
+.social-icons a { 
+  color: rgba(255,255,255,0.92); 
+  width: 44px; 
+  height: 44px; 
+  display: inline-flex; 
+  align-items: center; 
+  justify-content: center; 
+  border-radius: 8px; 
+  background: rgba(255,255,255,0.03); 
+  transition: transform .15s ease, background .15s ease; 
+}
+
+.social-icons a:hover { 
+  transform: translateY(-4px); 
+  background: rgba(255,255,255,0.06); 
+  color: var(--first-color); 
+}
+
+/* Footer tweak for contrast */
+footer.small, footer small { 
+  color: rgba(255,255,255,0.8); 
+}
+
+/* Efectos adicionales para tabla de productos */
+tbody tr {
+  transition: all 0.3s ease;
+}
+
+tbody tr:hover {
+  transform: scale(1.01);
+  box-shadow: 0 4px 8px rgba(255, 87, 34, 0.2);
+}
+
+.fw-bold {
+  font-weight: 700;
+}
+
+/* Estilo mejorado para enlaces de email */
+a[href^="mailto:"] {
+  color: var(--accent-color);
+}
+
+a[href^="mailto:"]:hover {
+  color: var(--first-color);
+  text-decoration: underline;
+}
